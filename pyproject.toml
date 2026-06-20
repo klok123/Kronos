@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kronos"
+version = "1.0.0"
+description = "Enhanced Edition of Kronos by klok123"
+dependencies = [
+    "torch",
+    "transformers",
+    "numpy",
+    "pandas",
+    "scikit-learn"
+]
