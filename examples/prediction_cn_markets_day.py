@@ -35,8 +35,8 @@ save_dir = "./outputs"
 os.makedirs(save_dir, exist_ok=True)
 
 # Setting
-TOKENIZER_PRETRAINED = "NeoQuasar/Kronos-Tokenizer-base"
-MODEL_PRETRAINED = "NeoQuasar/Kronos-base"
+TOKENIZER_PRETRAINED = "klok123/Kronos-Tokenizer-base"
+MODEL_PRETRAINED = "klok123/Kronos-base"
 DEVICE = "cpu"  # "cuda:0"
 MAX_CONTEXT = 512
 LOOKBACK = 400

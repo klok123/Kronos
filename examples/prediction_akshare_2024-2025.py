@@ -398,8 +398,8 @@ def main(stock_code="002354", stock_name="天娱数科", data_dir="./data", pred
     try:
         # 1. 加载模型和分词器
         print("\n步骤1: 加载Kronos模型和分词器...")
-        tokenizer = KronosTokenizer.from_pretrained("NeoQuasar/Kronos-Tokenizer-base")
-        model = Kronos.from_pretrained("NeoQuasar/Kronos-base")
+        tokenizer = KronosTokenizer.from_pretrained("klok123/Kronos-Tokenizer-base")
+        model = Kronos.from_pretrained("klok123/Kronos-base")
         print("✅ 模型加载完成")
 
         # 2. 实例化预测器

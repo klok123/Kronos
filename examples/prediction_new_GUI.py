@@ -1170,8 +1170,8 @@ def run_comprehensive_prediction_gui(stock_code, stock_name, data_dir, pred_days
         # 2. 加载模型和分词器
         update_progress("\n步骤2: 加载Kronos模型和分词器...")
         try:
-            tokenizer = KronosTokenizer.from_pretrained("NeoQuasar/Kronos-Tokenizer-base")
-            model = Kronos.from_pretrained("NeoQuasar/Kronos-base")
+            tokenizer = KronosTokenizer.from_pretrained("klok123/Kronos-Tokenizer-base")
+            model = Kronos.from_pretrained("klok123/Kronos-base")
             update_progress("✅ 模型加载完成 - 使用Kronos-base模型")
         except Exception as e:
             error_msg = f"❌ 模型加载失败: {e}"

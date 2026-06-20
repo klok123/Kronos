@@ -6,7 +6,7 @@
 <div align="center">
 
 </a> 
-<a href="https://huggingface.co/NeoQuasar"> 
+<a href="https://huggingface.co/klok123"> 
 <img src="https://img.shields.io/badge/🤗-Hugging_Face-yellow" alt="Hugging Face"> 
 </a> 
 <a href="https://klok123.github.io/Kronos-demo/"> <img src="https://img.shields.io/badge/🚀-Live_Demo-brightgreen" alt="Live Demo"> </a>
@@ -76,10 +76,10 @@ We release a family of pre-trained models with varying capacities to suit differ
 
 | Model        | Tokenizer                                                                       | Context length | Params  | Open-source                                                               |
 |--------------|---------------------------------------------------------------------------------| -------------- | ------ |---------------------------------------------------------------------------|
-| Kronos-mini  | [Kronos-Tokenizer-2k](https://huggingface.co/NeoQuasar/Kronos-Tokenizer-2k)     | 2048           | 4.1M   | ✅ [NeoQuasar/Kronos-mini](https://huggingface.co/NeoQuasar/Kronos-mini)  |
-| Kronos-small | [Kronos-Tokenizer-base](https://huggingface.co/NeoQuasar/Kronos-Tokenizer-base) | 512            | 24.7M  | ✅ [NeoQuasar/Kronos-small](https://huggingface.co/NeoQuasar/Kronos-small) |
-| Kronos-base  | [Kronos-Tokenizer-base](https://huggingface.co/NeoQuasar/Kronos-Tokenizer-base) | 512            | 102.3M | ✅ [NeoQuasar/Kronos-base](https://huggingface.co/NeoQuasar/Kronos-base)   |
-| Kronos-large | [Kronos-Tokenizer-base](https://huggingface.co/NeoQuasar/Kronos-Tokenizer-base) | 512            | 499.2M | ❌                                                                         |
+| Kronos-mini  | [Kronos-Tokenizer-2k](https://huggingface.co/klok123/Kronos-Tokenizer-2k)     | 2048           | 4.1M   | ✅ [klok123/Kronos-mini](https://huggingface.co/klok123/Kronos-mini)  |
+| Kronos-small | [Kronos-Tokenizer-base](https://huggingface.co/klok123/Kronos-Tokenizer-base) | 512            | 24.7M  | ✅ [klok123/Kronos-small](https://huggingface.co/klok123/Kronos-small) |
+| Kronos-base  | [Kronos-Tokenizer-base](https://huggingface.co/klok123/Kronos-Tokenizer-base) | 512            | 102.3M | ✅ [klok123/Kronos-base](https://huggingface.co/klok123/Kronos-base)   |
+| Kronos-large | [Kronos-Tokenizer-base](https://huggingface.co/klok123/Kronos-Tokenizer-base) | 512            | 499.2M | ❌                                                                         |
 
 
 ## 🚀 Getting Started
@@ -108,8 +108,8 @@ First, load a pre-trained Kronos model and its corresponding tokenizer from the 
 from model import Kronos, KronosTokenizer, KronosPredictor
 
 # Load from Hugging Face Hub
-tokenizer = KronosTokenizer.from_pretrained("NeoQuasar/Kronos-Tokenizer-base")
-model = Kronos.from_pretrained("NeoQuasar/Kronos-small")
+tokenizer = KronosTokenizer.from_pretrained("klok123/Kronos-Tokenizer-base")
+model = Kronos.from_pretrained("klok123/Kronos-small")
 ```
 
 #### 2. Instantiate the Predictor

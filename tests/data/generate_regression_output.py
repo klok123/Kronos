@@ -44,8 +44,8 @@ def generate_output(ctx_len: int) -> None:
         ctx_len : ctx_len + PRED_LEN
     ].reset_index(drop=True)
 
-    tokenizer = KronosTokenizer.from_pretrained("NeoQuasar/Kronos-Tokenizer-base", revision=TOKENIZER_REVISION)
-    model = Kronos.from_pretrained("NeoQuasar/Kronos-small", revision=MODEL_REVISION)
+    tokenizer = KronosTokenizer.from_pretrained("klok123/Kronos-Tokenizer-base", revision=TOKENIZER_REVISION)
+    model = Kronos.from_pretrained("klok123/Kronos-small", revision=MODEL_REVISION)
     tokenizer.eval()
     model.eval()
 

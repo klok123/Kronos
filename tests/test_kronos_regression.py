@@ -59,8 +59,8 @@ def test_kronos_predictor_regression(context_len):
     future_timestamp = df["timestamps"].iloc[context_len:context_len + len(expected_df)].reset_index(drop=True)
     expected = expected_df[FEATURE_NAMES].values.astype(np.float32)
 
-    tokenizer = KronosTokenizer.from_pretrained("NeoQuasar/Kronos-Tokenizer-base", revision=TOKENIZER_REVISION)
-    model = Kronos.from_pretrained("NeoQuasar/Kronos-small", revision=MODEL_REVISION)
+    tokenizer = KronosTokenizer.from_pretrained("klok123/Kronos-Tokenizer-base", revision=TOKENIZER_REVISION)
+    model = Kronos.from_pretrained("klok123/Kronos-small", revision=MODEL_REVISION)
     tokenizer.eval()
     model.eval()
 
@@ -95,8 +95,8 @@ def test_kronos_predictor_mse(context_len, expected_mse):
     if df.shape[0] <= context_len + MSE_PRED_LEN:
         raise ValueError("Example data does not contain enough rows for the random sample regression test.")
 
-    tokenizer = KronosTokenizer.from_pretrained("NeoQuasar/Kronos-Tokenizer-base", revision=TOKENIZER_REVISION)
-    model = Kronos.from_pretrained("NeoQuasar/Kronos-small", revision=MODEL_REVISION)
+    tokenizer = KronosTokenizer.from_pretrained("klok123/Kronos-Tokenizer-base", revision=TOKENIZER_REVISION)
+    model = Kronos.from_pretrained("klok123/Kronos-small", revision=MODEL_REVISION)
     tokenizer.eval()
     model.eval()
 
